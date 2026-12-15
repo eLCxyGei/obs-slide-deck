@@ -4,7 +4,6 @@
 #include <obs-module.h>
 
 #include <QCollator>
-#include <algorithm>
 #include <QDir>
 #include <QFileDialog>
 #include <QFileInfo>
@@ -13,6 +12,7 @@
 #include <QPainter>
 #include <QPixmap>
 #include <QVBoxLayout>
+#include <algorithm>
 #include <cstring>
 
 static SlideDeckDock *g_dock = nullptr;
