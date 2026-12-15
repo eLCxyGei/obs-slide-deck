@@ -4,6 +4,7 @@
 #include <obs-module.h>
 
 #include <QCollator>
+#include <algorithm>
 #include <QDir>
 #include <QFileDialog>
 #include <QFileInfo>
